@@ -28,6 +28,8 @@ For example, to have the **color wheel**, **value**, and **alpha** slider, use `
 
 More information about the `sliders` option can be viewed [here](Documentation#sliders);
 
+### inverseLabel
+Inverse text color has known readability issue when Value near 0.5 is chosen. It has been replaced with black/white color which has better readability.
 
 ## Deprecated Methods
 
