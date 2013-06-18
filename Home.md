@@ -7,6 +7,8 @@ Table of Contents
 3. [Demo](wiki/Demo)
 4. [Options](wiki/Options)
 5. [Methods](wiki/Methods)
+6. [Events](wiki/Events)
+6. [Theming and CSS](wiki/Theming)
 
 **Some useful pages for old users:**
 
