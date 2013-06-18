@@ -8,5 +8,6 @@ Table of Contents
 4. [Options](wiki/Options)
 5. [Methods](wiki/Methods)
 
-Some useful pages for old users:
+**Some useful pages for old users:**
+
 1. [Migration from v1](wiki/Migration)
