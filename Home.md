@@ -5,6 +5,7 @@ Table of Contents
 1. [Features](wiki/Features)
 2. [Installation](wiki/Installation)
 3. [Demo](wiki/Demo)
+4. Plugin Documentation
   1. [Options](wiki/Options)
   2. [Methods](wiki/Methods)
   3. [Events](wiki/Events)
