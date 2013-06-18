@@ -4,6 +4,8 @@ This plugin supports the following color modes:
 
 *   RGB
 *   RGBA
+*   HSV
+*   HSVA
 
 **MULTIPLE FORMAT**
 
@@ -16,10 +18,21 @@ There are numbers of formats which the color picker can display its value:
 *   **rgb%** format, e.g. rgb(100%, 100%, 100%)
 *   **rgba%** format, e.g. rgb(100%, 100%, 100%, 1)
 
+**INDIVIDUAL SLIDERS**
+
+The color picker can be set to display slider for each individual color channel.
+
+**COMPONENT COLOR RETRIEVAL**
+
+Get only the R, G, B, H, S, or V value from the selected color.
+
 **THEMING CAPABILITY**
 
 The color picker appearance can be customized using CSS. This package already contains two CSS variants which can be used as starting point to make your own theme.
 
+**ADJUSTABLE QUALITY**
+
+Whether you want to target modern browsers or the ones with older systems, there's options to adjust quality for performance boost.
 
 Planned Features
 ----------------
@@ -36,7 +49,3 @@ The color picker size can be adjusted with two options:
 **RESIZEABLE COLOR PICKER**
 
 Enables user to resize color picker so they can pick the color more precisely.
-
-**COMPONENT COLOR RETRIEVAL**
-
-Get only the R, G, or B value from the selected color.
