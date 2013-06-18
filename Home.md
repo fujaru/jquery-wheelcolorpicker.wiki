@@ -3,8 +3,10 @@ Welcome to the jQuery Wheel Color Picker Plugin Documentation! Here's the table 
 Table of Contents
 =================
 1. [Features](wiki/Features)
-2. [Installation](wiki/Installation)
-3. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
+2. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
+3. [Getting Started](wiki/Getting-Started)
+  1. [Installation](wiki/Getting-Started#installation)
+  2. [Usage](wiki/Getting-Started#usage)
 4. [Supported Browsers](wiki/Features#supported-browsers)
 5. [Plugin Documentation](wiki/Documentation)
   1. [Options](wiki/Documentation#Options)
@@ -15,3 +17,4 @@ Table of Contents
 **Some useful pages for old users:**
 
 1. [Migration from v1](wiki/Migration)
+2. [Fixes on v2](wiki/Fixes-on-v2)
