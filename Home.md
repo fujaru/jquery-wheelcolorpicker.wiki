@@ -2,7 +2,7 @@ Welcome to the jQuery Wheel Color Picker Plugin Wiki! Here's the table of conten
 
 Table of Contents
 -----------------
-1. [Features](https://github.com/fujaru/jquery-wheelcolorpicker)
+1. [Features](wiki/Features)
 2. [Installation](wiki/Installation)
 3. [Demo](wiki/Demo)
 4. [Options](wiki/Options)
