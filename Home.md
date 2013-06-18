@@ -2,4 +2,4 @@ Welcome to the jQuery Wheel Color Picker Plugin Wiki! Here's the table of conten
 
 Table of Contents
 -----------------
-1. Demo
+1. [Demo](Demo)
