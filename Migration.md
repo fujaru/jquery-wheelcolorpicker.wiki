@@ -1,1 +1,33 @@
-To be written.
+The new version 2 of this plugin was completely rewritten from stratch. Although some functions and options have been replaced or made redundant by better solutions, they remain exists to maintain compatibility and marked deprecated. These deprecated features are no longer maintained and could be removed at future releases. Therefore, you should make sure not to use the deprecated features and do migration as necessary.
+
+## Deprecated Options
+
+### color
+Individual color channel values are now consistently stored as an object. By implementing this way we now have several alternatives to retrieve and set color values:
+
+**Set color value**
+
+To set the color, Use `$(input).wheelColorPicker('setColor', value)` instead.
+
+Alternatives:
+
+1. Use `$(input).wheelColorPicker('setRgb', r, g, b)` to set color using RGB colors.
+2. Use `$(input).wheelColorPicker('setRgba', r, g, b, a)` to set color using RGB colors with alpha value.colors.
+3. Use `$(input).wheelColorPicker('setHsv', h, s, v)` to set color using HSV colors.
+4. Use `$(input).wheelColorPicker('setHsva', h, s, v, a)` to set color using HSV colors with alpha value.
+5. Use `$(input).wheelColorPicker('setAlpha', a)` to set only the alpha value.
+
+**Get color value**
+
+To retrieve color, use `$(input).wheelColorPicker('getColor', format)` instead.
+
+### alpha
+The new plugin now has 7 sliders which can be displayed/hidden individually. The alpha slider is one of them, which can be set using `sliders` option.
+
+For example, to have the **color wheel**, **value**, and **alpha** slider, use `$(input).wheelColorPicker('sliders', 'wva');`
+
+More information about the `sliders` option can be viewed [here](Documentation#sliders);
+
+
+## Deprecated Methods
+
