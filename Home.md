@@ -5,10 +5,10 @@ Table of Contents
 1. [Features](wiki/Features)
 2. [Installation](wiki/Installation)
 3. [Demo](wiki/Demo)
-4. [Options](wiki/Options)
-5. [Methods](wiki/Methods)
-6. [Events](wiki/Events)
-6. [Theming and CSS](wiki/Theming)
+  1. [Options](wiki/Options)
+  2. [Methods](wiki/Methods)
+  3. [Events](wiki/Events)
+4. [Theming and CSS](wiki/Theming)
 
 **Some useful pages for old users:**
 
