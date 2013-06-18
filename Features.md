@@ -1,6 +1,3 @@
-Features
---------
-
 **SUPPORTED COLORS**
 
 This plugin supports the following color modes:
