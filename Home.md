@@ -5,7 +5,7 @@ Table of Contents
 1. [Features](wiki/Features)
 2. [Installation](wiki/Installation)
 3. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
-4. [Supported Browsers](wiki/Features#Browsers)
+4. [Supported Browsers](wiki/Features#supported-browsers)
 5. [Plugin Documentation](wiki/Documentation)
   1. [Options](wiki/Documentation#Options)
   2. [Methods](wiki/Documentation#Methods)
