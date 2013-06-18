@@ -50,7 +50,7 @@ The color picker size can be adjusted with two options:
 
 Enables user to resize color picker so they can pick the color more precisely.
 
-
+<a name="Browsers"></a>
 Supported Browsers
 ------------------
 This plugin is supported in the following browsers:
