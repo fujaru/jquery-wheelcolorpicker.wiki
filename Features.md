@@ -49,3 +49,14 @@ The color picker size can be adjusted with two options:
 **RESIZEABLE COLOR PICKER**
 
 Enables user to resize color picker so they can pick the color more precisely.
+
+
+Supported Browsers
+------------------
+This plugin is supported in the following browsers:
+
+*   IE 9+
+*   Firefox 4+
+*   Opera 10+
+*   Chrome
+*   Safari 5+
