@@ -1,5 +1,11 @@
 The new version 2 of this plugin was completely rewritten from stratch. Although some functions and options have been replaced or made redundant by better solutions, they remain exists to maintain compatibility and marked deprecated. These deprecated features are no longer maintained and could be removed at future releases. Therefore, you should make sure not to use the deprecated features and do migration as necessary.
 
+## Obsolete Options
+
+### dir
+Previously, `dir` option was used to determine the location of image files. The plugin now uses separate CSS file to setup the color picker appearance and its images so the `dir` option is no longer needed. Instead of setting `dir`, now you have to include additional CSS file to the page in order to make the plugin work:
+    <link type="text/css" rel="stylesheet" href="path/to/css/wheelcolorpicker.css" />
+
 ## Deprecated Options
 
 ### color
