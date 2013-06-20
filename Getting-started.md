@@ -10,19 +10,23 @@ First, extract Wheel Color Picker archive to anywhere in your website directory.
   3. Other than those js file and css dir, you can discard them.
 
 Second, on your html page, add these lines to the `<head>` section:
+```html
     <link type="text/css" rel="stylesheet" href="path/to/css/wheelcolorpicker.css" />
     <script type="text/javascript" src="path/to/js/jquery-1.7.1.min.js"></script>
     <script type="text/javascript" src="path/to/js/jquery.wheelcolorpicker.js"></script>
+```
 If your website has dark dominant colors, you may wish to use `wheelcolorpicker.dark.css` file instead of `wheelcolorpicker.css`
 
 Create an `input` element which you want to convert it into color picker.
+```html
     <input type="text" name="color" id="ColorInput" value="#ff0000" />
+```
 
 Now add a javascript block (commonly in `<head>` section):
-    <script type="text/javascript">
+```js
     $(function() {
         $('#ColorInput').wheelColorPicker();
     });
-    </script>
+```
 
 That's it!
