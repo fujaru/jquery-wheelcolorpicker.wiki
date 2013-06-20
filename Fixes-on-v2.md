@@ -8,6 +8,10 @@ In version 1, the plugin shares some settings and data across color picker insta
 
 Wheel crosshair and slider drag boundary has been fixed. Now you can freely drag the cursor without getting it stuck.
 
+**METHOD CHAINING**
+
+One of jQuery features is method chaining. This plugin now supports method chaining, so you can do something like `$(input).wheelColorPicker('setColor', "#ff0000").wheelColorPicker('show');`
+
 Planned Migrations
 ------------------
 
