@@ -44,7 +44,9 @@ For example, to have the **color wheel**, **value**, and **alpha** slider, use `
 More information about the `sliders` option can be viewed [here](Documentation#sliders);
 
 ### userinput
-This option has been renamed to `userInput`. See the capital "I" letter.
+This option is planned to be removed. You should directly set the input element to **read-only**.
+
+`$(input).attr('readonly', true);`
 
 ### validate
 This option has been renamed to `autoConvert`.
