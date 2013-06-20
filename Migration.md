@@ -6,6 +6,10 @@ The new version 2 of this plugin was completely rewritten from stratch. Although
 Previously, `dir` option was used to determine the location of image files. The plugin now uses separate CSS file to setup the color picker appearance and its images so the `dir` option is no longer needed. Instead of setting `dir`, now you have to include additional CSS file to the page in order to make the plugin work:
     <link type="text/css" rel="stylesheet" href="path/to/css/wheelcolorpicker.css" />
 
+### inverseLabel
+Inverse text color has known readability issue when Value near 0.5 is chosen. It has been replaced with black/white color which has better readability.
+
+
 ## Deprecated Options
 
 ### color
@@ -42,8 +46,20 @@ More information about the `sliders` option can be viewed [here](Documentation#s
 ### userinput
 This option has been renamed to `userInput`. See the capital "I" letter.
 
-### inverseLabel
-Inverse text color has known readability issue when Value near 0.5 is chosen. It has been replaced with black/white color which has better readability.
+### validate
+This option has been renamed to `autoConvert`.
 
 ## Deprecated Methods
 
+## Theming
+
+Version 2 has a very different DOM structure, hence the previous CSS definition will no longer work. If you have previously made your own theme, here's the basic guidelines to help you convert:
+
+1. Change `#jQWheelColorPickerDlgSomething` to `.jQWCP-wSomething`. Version 2 supports multiple instances of color picker, so we use CSS classes instead of ID.
+2. `#jQWheelColorPickerDlg` becomes `.jQWCP-wWidget`
+3. `#jQWheelColorPickerDlgWheel` becomes `.jQWCP-wWheel`
+4. `#jQWheelColorPickerDlgCross` becomes `.jQWCP-wWheelCursor`
+5. `#jQWheelColorPickerDlgArrow` becomes `.jQWCP-scursor`. This class is used for all sliders.
+6. `#jQWheelColorPickerDlgSlider` becomes `.jQWCP-slider`. This class is used for all sliders.
+
+See [Theming](Theming) for more information regarding theming.
