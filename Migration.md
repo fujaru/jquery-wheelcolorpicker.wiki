@@ -51,6 +51,10 @@ This option has been renamed to `autoConvert`.
 
 ## Deprecated Methods
 
+### color
+
+See [deprecated color option](#color).
+
 ## Theming
 
 Version 2 has a very different DOM structure, hence the previous CSS definition will no longer work. If you have previously made your own theme, here's the basic guidelines to help you convert:
