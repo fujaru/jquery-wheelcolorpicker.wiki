@@ -49,10 +49,14 @@ This option has been renamed to `userInput`. See the capital "I" letter.
 ### validate
 This option has been renamed to `autoConvert`.
 
+## Obsolete Methods
+
+### updateColor
+This method has been replaced with `setColor`.
+
 ## Deprecated Methods
 
 ### color
-
 See [deprecated color option](#color).
 
 ## Theming
