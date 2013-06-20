@@ -46,7 +46,11 @@ More information about the `sliders` option can be viewed [here](Documentation#s
 ### userinput
 This option is planned to be removed. You should directly set the input element to **read-only**.
 
-`$(input).attr('readonly', true);`
+**If `userinput` is true**
+    $(input).attr('readonly', true);
+
+**If `userinput` is false**
+    $(input).removeAttr('readonly');
 
 ### validate
 This option has been renamed to `autoConvert`.
