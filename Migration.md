@@ -54,10 +54,19 @@ This option has been renamed to `autoConvert`.
 ### updateColor
 This method has been replaced with `setColor`.
 
+### updateValue
+This method was intended for internal use. The newer plugin code doesn't need this method anymore.
+
 ## Deprecated Methods
 
 ### color
 See [deprecated color option](#color).
+
+### updateSelections
+This method was intended for internal use. This method updates the slider and wheel cursor positions to match the currently selected color. If you ever needed this method, the same functionality can be done by doing these:
+
+    $(input).wheelColorPicker('redrawSliders'); // To redraw slider backgrounds
+    $(input).wheelColorPicker('updateSliders'); // To update slider positions
 
 ## Theming
 
