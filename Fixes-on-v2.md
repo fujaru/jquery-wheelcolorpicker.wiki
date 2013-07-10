@@ -12,13 +12,3 @@ Wheel crosshair and slider drag boundary has been fixed. Now you can freely drag
 
 One of jQuery features is method chaining. This plugin now supports method chaining, so you can do something like `$(input).wheelColorPicker('setColor', "#ff0000").wheelColorPicker('show');`
 
-Planned Migrations
-------------------
-
-In this development stage, there are a few features left that have not yet been migrated to version 2. They are listed here for developer's reference.
-
-**DESTROY METHOD**
-
-Destroy the color picker and return the input elm to its original state.
-
-
