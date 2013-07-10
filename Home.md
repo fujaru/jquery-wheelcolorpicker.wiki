@@ -9,9 +9,10 @@ Table of Contents
   2. [Usage](wiki/Getting-Started#usage)
 4. [Supported Browsers](wiki/Features#supported-browsers)
 5. [Plugin Documentation](wiki/Documentation)
-  1. [Options](wiki/Documentation#Options)
-  2. [Methods](wiki/Documentation#Methods)
-  3. [Events](wiki/Documentation#Events)
+  1. [Options](wiki/Documentation#options)
+  2. [Methods](wiki/Documentation#methods)
+  3. [Events](wiki/Documentation#events)
+  4. [Static Functions](wiki/Documentation#static-functions)
 6. [Theming and CSS](wiki/Theming)
 
 **Some useful pages for old users:**
