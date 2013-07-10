@@ -67,11 +67,9 @@ The color picker size can be adjusted with two options:
 *   **fixed** size in width x height px
 *   **stretch** the width to be the same as it's corresponding input element
 
-<!--
 **RESIZEABLE COLOR PICKER**
 
 Enables user to resize color picker so they can pick the color more precisely.
--->
 
 Supported Browsers
 ------------------
