@@ -4,6 +4,7 @@ This plugin supports the following color modes:
 
 *   RGB
 *   HSV
+*   HSB
 *   Alpha channel
 
 **MULTIPLE FORMAT**
@@ -16,10 +17,14 @@ There are numbers of formats which the color picker can display its value:
 *   **rgba** format, e.g. rgba(255, 255, 255, 1)
 *   **rgb%** format, e.g. rgb(100%, 100%, 100%)
 *   **rgba%** format, e.g. rgb(100%, 100%, 100%, 100%)
-*   **hsv** format, e.g. hsv(1, 1, 1)
-*   **hsva** format, e.g. hsva(1, 1, 1, 1)
+*   **hsv** format, e.g. hsv(360, 1, 1)
+*   **hsva** format, e.g. hsva(360, 1, 1, 1)
 *   **hsv%** format, e.g. hsv(100%, 100%, 100%)
 *   **hsva%** format, e.g. hsva(100%, 100%, 100%, 100%)
+*   **hsb** format, e.g. hsb(360, 1, 1)
+*   **hsba** format, e.g. hsba(360, 1, 1, 1)
+*   **hsb%** format, e.g. hsb(100%, 100%, 100%)
+*   **hsba%** format, e.g. hsba(100%, 100%, 100%, 100%)
 
 **INDIVIDUAL SLIDERS**
 
@@ -62,10 +67,11 @@ The color picker size can be adjusted with two options:
 *   **fixed** size in width x height px
 *   **stretch** the width to be the same as it's corresponding input element
 
+<!--
 **RESIZEABLE COLOR PICKER**
 
 Enables user to resize color picker so they can pick the color more precisely.
-
+-->
 
 Supported Browsers
 ------------------
