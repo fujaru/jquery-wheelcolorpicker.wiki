@@ -19,6 +19,7 @@ Table of Contents
   2. [Internal Properties](wiki/Developer-Docs#internal-properties)
   3. [Internal Functions](wiki/Developer-Docs#internal-functions)
   4. [Internal Event Handlers](wiki/Developer-Docs#internal-event-handlers)
+8. [Developer Tools](wiki/Developer-Tools)
 
 **Some useful pages for old users:**
 
