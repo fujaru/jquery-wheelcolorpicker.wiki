@@ -105,9 +105,9 @@ This function is made to maintain compatibility with deprecated alpha option.
 ### color
 `since 1.x` `deprecated`
 ```
-$(elm).wheelColorPicker('color' [, number value])
+$(elm).wheelColorPicker('color' [, string value])
 ```
-Get/set color.
+Get/set color. This function is deprecated. To get color, use `getValue()` and to set color, use `setValue()` instead of this function.
 
 ### destroy
 `since 1.x`
