@@ -13,62 +13,66 @@ There are various way to get or set options.
 `$(elm).wheelColorPicker('optionName')`
 
 ### format
-Color naming style. See [colorToStr](#colortostr) for all available formats.
+`string` Color naming style. See [colorToStr](#colortostr) for all available formats.
 
-### live
-Boolean Enable dynamic slider gradients.
+### live `since 2.0`
+`boolean` Enable dynamic slider gradients.
 
 ### preview
-Boolean Enable live color preview on input field
+`boolean` Enable live color preview on input field
 
-### userinput
-(Deprecated) Boolean Enable picking color by typing directly
+### userinput `deprecated by 2.0`
+`boolean` Enable picking color by typing directly. Instead of using this option, please use `readonly="readonly"` attribute on the input field.
 
-### validate
-(Deprecated) Boolean When userinput is enabled, always convert the input value to a specified format. This option is deprecated. use autoConvert instead.
+### validate `deprecated by 2.0`
+`boolean` When userinput is enabled, always convert the input value to a specified format. This option is deprecated. use autoConvert instead.
 
-### autoConvert
-Boolean Automatically convert inputted value to speified format.
+### autoConvert `todo`
+`boolean` Automatically convert inputted value to speified format.
 
-### color
-Mixed Initial value in any of supported color value format or as an object. Setting this value will override the current input value.
+### color `deprecated by 2.0`
+`mixed` Initial value in any of supported color value format or as an object. Setting this value will override the current input value.
 
-### alpha
-(Deprecated) Boolean Force the color picker to use alpha value despite its selected color format. This option is deprecated. Use sliders = "a" instead.
+### alpha `deprecated by 2.0`
+`boolean` Force the color picker to use alpha value despite its selected color format. This option is deprecated. Use sliders = "a" instead.
 
-### inverseLabel
-(deprecated) Boolean use inverse color for input label instead of black/white color.
+### inverseLabel `deprecated by 2.0`
+`boolean` use inverse color for input label instead of black/white color.
 
 ### preserveWheel
-Boolean preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1.
+`boolean` preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1.
 
-### cssClass
-Object CSS Classes to be added to the color picker.
+### cssClass `since 2.0`
+`string` CSS Classes to be added to the color picker. Separated by space.
 
-### width [todo]
-Mixed Color picker width, either in px or 'stretch' to fit the input width. If null then the default CSS size will be used.
+### width `todo`
+`mixed` Color picker width, either in px or 'stretch' to fit the input width. If null then the default CSS size will be used.
 
-### height [todo]
-Integer Color picker height in px. If null then the default CSS size will be used.
+### height `todo`
+`integer` Color picker height in px. If null then the default CSS size will be used.
 
-### layout
+### layout `since 2.0`
 `string [block|popup]`
 Layout mode.
 
-### animDuration
+### animDuration `since 2.0`
 Number Duration for transitions such as fade-in and fade-out.
 
-### quality
+### quality `since 2.0`
 `number`
 Number Quality factor. The normal quality is 1.
 
-## sliders
+### sliders `since 2.0`
 `string [whsvrgbap]`
 String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
 
-## showLabels
+### showSliderLabel `todo`
 `boolean`
 Show labels for each slider.
+
+### showSliderValue `todo`
+`boolean`
+Show numeric value of each slider.
 
 Methods
 -------
