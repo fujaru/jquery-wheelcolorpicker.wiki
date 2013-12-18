@@ -15,64 +15,76 @@ There are various way to get or set options.
 ### format
 `string` Color naming style. See [colorToStr](#colortostr) for all available formats.
 
-### live `since 2.0`
+### live 
+`since 2.0`<br />
 `boolean` Enable dynamic slider gradients.
 
 ### preview
 `boolean` Enable live color preview on input field
 
-### userinput `deprecated by 2.0`
+### userinput 
+`deprecated by 2.0`<br />
 `boolean` Enable picking color by typing directly. Instead of using this option, please use `readonly="readonly"` attribute on the input field.
 
-### validate `deprecated by 2.0`
+### validate 
+`deprecated by 2.0`<br />
 `boolean` When userinput is enabled, always convert the input value to a specified format. This option is deprecated. use autoConvert instead.
 
-### autoConvert `todo`
+### autoConvert 
+`todo`<br />
 `boolean` Automatically convert inputted value to speified format.
 
-### color `deprecated by 2.0`
+### color 
+`deprecated by 2.0`<br />
 `mixed` Initial value in any of supported color value format or as an object. Setting this value will override the current input value.
 
-### alpha `deprecated by 2.0`
+### alpha 
+`deprecated by 2.0`<br />
 `boolean` Force the color picker to use alpha value despite its selected color format. This option is deprecated. Use sliders = "a" instead.
 
-### inverseLabel `deprecated by 2.0`
+### inverseLabel 
+`deprecated by 2.0`<br />
 `boolean` use inverse color for input label instead of black/white color.
 
 ### preserveWheel
 `boolean` preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1.
 
-### cssClass `since 2.0`
+### cssClass 
+`since 2.0`<br />
 `string` CSS Classes to be added to the color picker. Separated by space.
 
-### width `todo`
+### width 
+`todo`<br />
 `mixed` Color picker width, either in px or 'stretch' to fit the input width. If null then the default CSS size will be used.
 
-### height `todo`
+### height 
+`todo`<br />
 `integer` Color picker height in px. If null then the default CSS size will be used.
 
-### layout `since 2.0`
+### layout 
+`since 2.0`<br />
 `string [block|popup]`
 Layout mode.
 
-### animDuration `since 2.0`
+### animDuration 
+`since 2.0`<br />
 Number Duration for transitions such as fade-in and fade-out.
 
-### quality `since 2.0`
-`number`
-Number Quality factor. The normal quality is 1.
+### quality 
+`since 2.0`<br />
+`number` Number Quality factor. The normal quality is 1.
 
-### sliders `since 2.0`
-`string [whsvrgbap]`
-String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
+### sliders 
+`since 2.0`<br />
+`string [whsvrgbap]` String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
 
-### showSliderLabel `todo`
-`boolean`
-Show labels for each slider.
+### showSliderLabel 
+`todo`<br />
+`boolean` Show labels for each slider.
 
-### showSliderValue `todo`
-`boolean`
-Show numeric value of each slider.
+### showSliderValue 
+`todo`<br />
+`boolean` Show numeric value of each slider.
 
 Methods
 -------
