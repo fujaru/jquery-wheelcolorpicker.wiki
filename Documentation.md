@@ -96,14 +96,14 @@ Methods can be called by first selecting jQuery objects. The syntax is:
 `$(elm).wheelColorPicker('methodName', arg1, arg2, ...)`
 
 ### alpha
-`since 2.0` `deprecated`
+`since 2.0` `deprecated by 2.0`
 ```
 $(elm).wheelColorPicker('alpha' [, number value])
 ```
 This function is made to maintain compatibility with deprecated alpha option.
 
 ### color
-`since 1.x` `deprecated`
+`since 1.x` `deprecated by 2.0`
 ```
 $(elm).wheelColorPicker('color' [, string value])
 ```
@@ -192,7 +192,7 @@ void $(elm).wheelColorPicker('staticInit)
 Initialization for all color pickers. This function is called automatically during initialization of any first color picker. No need to call this function explicitly.
 
 ### updateSelection
-`since 1.x` `deprecated`
+`since 1.x` `deprecated by 2.0`
 ```
 $(elm).wheelColorPicker('updateSelection')
 ```
