@@ -14,8 +14,11 @@ Table of Contents
   3. [Events](wiki/Documentation#events)
   4. [Static Functions](wiki/Documentation#static-functions)
 6. [Theming and CSS](wiki/Theming)
-7. Developer Documentation
-  1. [Internal Data](wiki/Internal-Data)
+7. [Developer Documentation](wiki/Developer-Docs)
+  1. [Internal Data](wiki/Developer-Docs#internal-data)
+  2. [Internal Properties](wiki/Developer-Docs#internal-properties)
+  3. [Internal Functions](wiki/Developer-Docs#internal-functions)
+  4. [Internal Event Handlers](wiki/Developer-Docs#internal-event-handlers)
 
 **Some useful pages for old users:**
 
