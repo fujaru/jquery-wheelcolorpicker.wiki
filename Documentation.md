@@ -129,6 +129,10 @@ Events
 
 When an element is converted into wheel color picker, there are a few events you can bind.
 
+### change
+`since 2.1`<br />
+`$(elm).on('change', function);`<br />
+The change event is sent to an element when its value changes, either by typing directly or by using the color picker. The event handler will be triggered once the element loses focus. Currently, it only works for "popup" layout.
 
 
 Static Functions
