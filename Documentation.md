@@ -96,36 +96,118 @@ Methods can be called by first selecting jQuery objects. The syntax is:
 `$(elm).wheelColorPicker('methodName', arg1, arg2, ...)`
 
 ### alpha
+`since 2.0` `deprecated`
+```
+$(elm).wheelColorPicker('alpha' [, number value])
+```
+This function is made to maintain compatibility with deprecated alpha option.
 
 ### color
+`since 1.x` `deprecated`
+```
+$(elm).wheelColorPicker('color' [, number value])
+```
+Get/set color.
 
 ### destroy
+`since 1.x`
+```
+$(elm).wheelColorPicker('destroy')
+```
+Destroy the color picker and return an element to its normal state.
 
 ### getColor
+`since 2.0`
+```
+object $(elm).wheelColorPicker('getColor')
+```
+Return color components as an object. The object consists of:
+```
+{
+  r: red,
+  g: green,
+  b: blue,
+  h: hue,
+  s: saturation,
+  v: value,
+  a: alpha
+}
+```
 
 ### getValue
+`since 1.x`
+```
+string $(elm).wheelColorPicker('getValue' [, string format])
+```
+Return the color value as string in specified format. If format is not provided, it will use the format specified in `format` option. See colorToStr() for more information regarding available formats.
 
 ### hide
+`since 1.x`
+```
+$(elm).wheelColorPicker('hide', event e)
+```
+Hide the color picker dialog. This function is only applicable to popup mode color picker layout.
 
 ### init
+`since 1.x`
+```
+$(elm).wheelColorPicker('init')
+```
+Initialize wheel color picker. There's no need to explicitly call init function as this function is automatically called during first time `$(elm).wheelColorPicker([options])` is executed.
 
 ### redrawSliders
+`since 2.0`
+```
+$(elm).wheelColorPicker('redrawSliders' [, string sliders [, boolean force]])
+```
 
 ### setColor
+`since 2.0`
 
 ### setHsv
+`since 2.0`
 
 ### setRgb
+`since 2.0`
 
 ### setValue
+`since 1.x`
+```
+$(elm).wheelColorPicker('setValue', string value)
+```
+Set color value by providing string. Various formats are accepted. See strToColor() for available formats.
 
 ### show
+`since 1.x`
+```
+$(elm).wheelColorPicker('show')
+```
+Show the color picker dialog. This function is only applicable to popup mode color picker layout.
 
 ### staticInit
+`since 2.0`
+```
+void $(elm).wheelColorPicker('staticInit)
+```
+Initialization for all color pickers. This function is called automatically during initialization of any first color picker. No need to call this function explicitly.
 
 ### updateSelection
+`since 1.x` `deprecated`
+```
+$(elm).wheelColorPicker('updateSelection')
+```
+Update color dialog selection to match current selectedColor value. This function is deprecated since it can be replaced by executing the following lines:
+```
+$(elm).wheelColorPicker('redrawSliders');
+$(elm).wheelColorPicker('updateSliders');
+```
 
 ### updateSliders
+`since 2.0`
+```
+$(elm).wheelColorPicker('updateSliders')
+```
+Update slider positions.
 
 Events
 ------
