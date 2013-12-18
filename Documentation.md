@@ -143,7 +143,9 @@ Static functions can be called from without selecting any jQuery object. The syn
 
 ### colorToStr
 `since 2.0`
-`string colorToStr(object color, string format)`
+```
+string colorToStr(object color, string format)
+```
 Convert color object to string in specified format.
 
 Available formats to be passed to `format` parameter:
@@ -164,7 +166,9 @@ Available formats to be passed to `format` parameter:
 
 ### hsvToRgb
 `since 2.0`
-`string hsvToRgb(number h, number s, number v)`
+```
+string hsvToRgb(number h, number s, number v)
+```
 Convert HSV values to RGB.
 
 **Example**
@@ -180,12 +184,16 @@ return: {
 
 ### rgbToHsv
 `since 2.0`
-`string rgbToHsv(number r, number g, number b)`
+```
+string rgbToHsv(number r, number g, number b)
+```
 Convert RGB values to HSV.
 
 ### strToColor
 `since 2.0`
-`object strToColor(string val)`
+```
+object strToColor(string val)
+```
 Convert string to color object containing R, G, B values (or additional H, S, V values).
 Please note that if RGB color is supplied, the returned value will only contain RGB.
 If invalid string is supplied, FALSE will be returned.
