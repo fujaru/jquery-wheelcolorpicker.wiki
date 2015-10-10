@@ -1,5 +1,5 @@
-Table of Contents
-=================
+Contents
+=========
 1. [Features](wiki/Features)
 2. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
 3. [Getting Started](wiki/Getting-Started)
