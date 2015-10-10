@@ -75,7 +75,7 @@ Number Duration for transitions such as fade-in and fade-out.
 
 ### quality 
 `since 2.0`<br />
-`number` Number Quality factor. The normal quality is 1.
+`number` Rendering details quality. The normal quality is 1. Setting less than 0.2 may make the sliders ugly, while setting the value too high might affect performance.
 
 ### sliders 
 `since 2.0`<br />
@@ -98,6 +98,15 @@ Number Duration for transitions such as fade-in and fade-out.
 ### showSliderValue 
 `todo`<br />
 `boolean` Show numeric value of each slider.
+
+### rounding
+`since 2.3`<br />
+`number` Round the alpha value to N decimal digits. Default is 2. Set -1 to disable rounding.
+
+### htmlOptions
+`since 2.3`<br />
+`boolean` Load options from HTML attributes. To set options using HTML attributes, prefix these options with 'data-wcp-' as attribute names.
+
 
 Methods
 -------
