@@ -81,15 +81,15 @@ Number Duration for transitions such as fade-in and fade-out.
 `since 2.0`<br />
 `string [whsvrgbap]` String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
 
-`w` color wheel
-`h` hue slider
-`s` saturation slider
-`v` value slider
-`r` red slider
-`g` green slider
-`b` blue slider
-`a` alpha slider
-`p` color preview
+`w` color wheel<br />
+`h` hue slider<br />
+`s` saturation slider<br />
+`v` value slider<br />
+`r` red slider<br />
+`g` green slider<br />
+`b` blue slider<br />
+`a` alpha slider<br />
+`p` color preview<br />
 
 ### showSliderLabel 
 `todo`<br />
