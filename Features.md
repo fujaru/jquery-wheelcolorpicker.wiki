@@ -7,7 +7,7 @@ This plugin supports the following color modes:
 *   HSB
 *   Alpha channel
 
-**MULTIPLE FORMAT**
+**MULTIPLE FORMATS**
 
 There are numbers of formats which the color picker can display its value:
 
