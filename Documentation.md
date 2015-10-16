@@ -69,6 +69,11 @@ There are various way to get or set options.
 `string [block|popup]`
 Layout mode.
 
+### hideKeyboard
+`since 2.4`<br />
+`boolean`
+Keep input blurred to avoid on screen keyboard appearing. This option is useful for mobile browser, but desktop user will not be able to type on the input element if this option is enabled.
+
 ### animDuration 
 `since 2.0`<br />
 Number Duration for transitions such as fade-in and fade-out.
