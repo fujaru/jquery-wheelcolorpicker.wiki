@@ -7,7 +7,9 @@ There are various way to get or set options.
 `$(elm).wheelColorPicker( options )` 
 
 2. To set options via HTML: <br />
-`<input type="text" data-wheelcolorpicker data-wcp-option1="value" data-wcp-option2="value" />`<br />
+```html
+<input type="text" data-wheelcolorpicker data-wcp-option1="value" data-wcp-option2="value" />
+```
 where `option1` and `option2` (and so on) are option names you could find below.
 
 3. To set one option value: <br />
