@@ -9,6 +9,12 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 !iOS
 !Windows Mobile
 |-
+!Chrome
+|yes
+|yes
+|?
+| -
+|-
 !IE
 |9
 | -
@@ -30,12 +36,6 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 !Opera
 |12
 |?
-|?
-| -
-|-
-!Chrome
-|yes
-|yes
 |?
 | -
 |-
