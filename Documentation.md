@@ -3,17 +3,17 @@ Options
 
 There are various way to get or set options.
 
-1. To set multiple options at initialization:
+1. To set multiple options at initialization:<br />
 `$(elm).wheelColorPicker( options )` 
 
-2. To set options via HTML:
+2. To set options via HTML: <br />
 `<input type="text" data-wheelcolorpicker data-wcp-option1="value" data-wcp-option2="value" />`<br />
 where `option1` and `option2` (and so on) are option names you could find below.
 
-3. To set one option value:
+3. To set one option value: <br />
 `$(elm).wheelColorPicker('optionName', value)`
 
-4. To get option value:
+4. To get option value: <br />
 `$(elm).wheelColorPicker('optionName')`
 
 ### format
