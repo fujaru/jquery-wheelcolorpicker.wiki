@@ -30,7 +30,7 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 !Firefox
 |3.6
 |?
-|?
+| -
 | -
 |-
 !Opera
