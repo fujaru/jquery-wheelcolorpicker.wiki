@@ -11,10 +11,10 @@ Contents
   2. [Usage](Getting-Started#usage)
 4. [Supported Browsers](Features#supported-browsers)
 5. [Plugin Documentation](Documentation)
-  1. [Options](Plugin_Options)
-  2. [Methods](Plugin\:Methods)
-  3. [Events](Plugin:Events)
-  4. [Static Functions](Plugin:Static-Functions)
+  1. [[Options|Plugin:Options]]
+  2. [[Methods|Plugin:Methods]]
+  3. [[Events|Plugin:Events]]
+  4. [[Static Functions|Plugin:Static-Functions]]
 6. [Theming and CSS](Theming)
 7. [Developer Documentation](Developer-Docs)
   1. [Internal Data](Developer-Docs#internal-data)
@@ -25,4 +25,4 @@ Contents
 9. [Migration from v1](Migration)
 
 ### Version 2
-* [What's New](v2:What's-New)
+* [[What's New|v2:What's-New]]
