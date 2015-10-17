@@ -1,6 +1,6 @@
 Contents
 =========
-[Project Homepage](http://www.jar2.net/projects/jquery-wheelcolorpicker)
+[Project Homepage](http://www.jar2.net/projects/jquery-wheelcolorpicker)<br />
 [npm Repository](http://www.npm.com/package/jquery-wheelcolorpicker)
 
 ### Documentation
