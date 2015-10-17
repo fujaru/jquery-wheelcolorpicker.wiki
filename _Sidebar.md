@@ -22,3 +22,6 @@ Contents
   3. [Internal Functions](wiki/Developer-Docs#internal-functions)
   4. [Internal Event Handlers](wiki/Developer-Docs#internal-event-handlers)
 8. [Developer Tools](wiki/Developer-Tools)
+9. [Migration from v1](wiki/Migration)
+
+### Version 2
