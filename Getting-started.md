@@ -1,7 +1,9 @@
 Installation
 ------------
 
-Installing Wheel Color Picker plugin is pretty straightforward! First, you should already have downloaded this plugin and, of course, jQuery library. If not, go to [jQuery Plugin Registry](http://plugins.jquery.com/wheelcolorpicker/) to download it.
+Installing Wheel Color Picker plugin is pretty straightforward! First, you should already have downloaded this plugin and, of course, jQuery library. If not, download them here:
+* [jQuery](http://www.jquery.com/)
+* [Wheel Color Picker Plugin](http://www.jar2.net/projects/jquery-wheelcolorpicker)
 
 Now you have them in your hands.
 
@@ -19,7 +21,7 @@ Second, on your html page, add these lines to the `<head>` section:
     <script type="text/javascript" src="path/to/js/jquery-1.7.1.min.js"></script>
     <script type="text/javascript" src="path/to/js/jquery.wheelcolorpicker.js"></script>
 ```
-If your website has dark dominant colors, you may wish to use `wheelcolorpicker.dark.css` file instead of `wheelcolorpicker.css`
+If your website has dark color scheme, you may wish to use `wheelcolorpicker.dark.css` file instead of `wheelcolorpicker.css`
 
 Create an `input` element which you want to convert it into color picker.
 ```html
