@@ -12,7 +12,7 @@ Contents
 4. [Supported Browsers](Features#supported-browsers)
 5. [Plugin Documentation](Documentation)
   1. [Options](Plugin_Options)
-  2. [Methods](Plugin:Methods)
+  2. [Methods][Plugin:Methods]
   3. [Events](Plugin:Events)
   4. [Static Functions](Plugin:Static-Functions)
 6. [Theming and CSS](Theming)
