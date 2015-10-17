@@ -4,7 +4,7 @@ Contents
 [npm Repository](http://www.npm.com/package/jquery-wheelcolorpicker)
 
 ### Documentation
-1. [Features](wiki/Features)
+1. [Features](/wiki/Features)
 2. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
 3. [Getting Started](wiki/Getting-Started)
   1. [Installation](wiki/Getting-Started#installation)
