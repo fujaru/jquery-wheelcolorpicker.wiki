@@ -1,4 +1,4 @@
-Wheel Color Picker plugin has been tested on various browsers. Version numbers on the table below are the lowest browser versions tested and supported.
+Wheel Color Picker plugin has been tested on various browsers. Version numbers on the table below are the lowest browser versions tested and known to work on.
 
 === 2.4 ===
 {|
@@ -42,7 +42,7 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 !Safari
 |5
 | -
-|?
+|7
 | -
 |}
 
