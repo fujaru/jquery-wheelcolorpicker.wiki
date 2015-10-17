@@ -12,7 +12,7 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 !Chrome
 |yes
 |yes
-|?
+|yes
 | -
 |-
 !IE
