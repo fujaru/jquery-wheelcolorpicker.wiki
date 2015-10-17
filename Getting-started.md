@@ -28,7 +28,7 @@ Create an `input` element. Add `data-wheelcolorpicker` attribute to attach a col
     <input type="text" name="color" id="ColorInput" value="#ff0000" data-wheelcolorpicker />
 ```
 
-### For version 2.2 or earlier
+#### For version 2.2 or earlier
 
 Add the following javascript code to attach a color picker to the input element (commonly in `<head>` section):
 ```js
