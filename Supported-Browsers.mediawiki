@@ -1,0 +1,84 @@
+Wheel Color Picker plugin has been tested on various browsers.
+
+=== 2.4 ===
+{|
+|-
+!Browser
+!Desktop
+!Android
+!iOS
+|-
+!IE
+|9
+| -
+| -
+|-
+!Edge
+|12
+| -
+| -
+|-
+!Firefox
+|3.6
+|?
+|?
+|-
+!Opera
+|12
+|?
+|?
+|-
+!Chrome
+|yes
+|yes
+|?
+|-
+!Safari
+|5
+| -
+|?
+|}
+
+=== 2.0 ===
+{|
+|-
+!Browser
+!Version
+|-
+!IE
+|9
+|-
+!Firefox
+|4
+|-
+!Opera
+|12
+|-
+!Chrome
+|yes
+|-
+!Safari
+|5
+|}
+
+=== 1.3 ===
+{|
+|-
+!Browser
+!Version
+|-
+!IE
+|9
+|-
+!Firefox
+|4
+|-
+!Opera
+|10
+|-
+!Chrome
+|yes
+|-
+!Safari
+|5
+|}
