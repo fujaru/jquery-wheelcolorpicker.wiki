@@ -25,3 +25,4 @@ Contents
 9. [Migration from v1](wiki/Migration)
 
 ### Version 2
+* [Fixes on v2](wiki/v2:Fixes-on-v2)
