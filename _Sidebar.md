@@ -11,7 +11,7 @@ Contents
   2. [Usage](Getting-Started#usage)
 4. [Supported Browsers](Features#supported-browsers)
 5. [Plugin Documentation](Documentation)
-  1. [Options](Plugin:Options)
+  1. [Options](Plugin_Options)
   2. [Methods](Plugin:Methods)
   3. [Events](Plugin:Events)
   4. [Static Functions](Plugin:Static-Functions)
