@@ -2,7 +2,7 @@ Installation
 ------------
 
 Installing Wheel Color Picker plugin is pretty straightforward! First, you should already have downloaded this plugin and, of course, jQuery library. If not, download them here:
-* [jQuery](http://www.jquery.com/) (version 1.7.1 is included in the plugin, you may want to download the latest version though)
+* [jQuery](http://www.jquery.com/)
 * [Wheel Color Picker Plugin](http://www.jar2.net/projects/jquery-wheelcolorpicker)
 
 Now you have them in your hands.
