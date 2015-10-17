@@ -24,4 +24,4 @@ Table of Contents
 **Some useful pages for old users:**
 
 1. [Migration from v1](wiki/Migration)
-2. [Fixes on v2](wiki/Fixes-on-v2)
+2. [Fixes on v2](wiki/v2:Fixes-on-v2)
