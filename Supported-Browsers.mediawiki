@@ -29,7 +29,7 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 |-
 !Firefox
 |3.6
-|?
+|yes<sup>1</sup>
 | -
 | -
 |-
@@ -45,6 +45,8 @@ Wheel Color Picker plugin has been tested on various browsers. Version numbers o
 |7
 | -
 |}
+
+<sup>1</sup> Known bugs exist. See [[issues|https://github.com/fujaru/jquery-wheelcolorpicker/issues]] page for details.
 
 === 2.0 ===
 {|
