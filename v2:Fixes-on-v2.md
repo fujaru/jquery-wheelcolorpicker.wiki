@@ -1,5 +1,9 @@
 The new version 2 introduces various fixes over issues which persisted on version 1.
 
+**TOUCH SUPPORT** `since 2.4`
+
+Wheel color picker is now usable on touch browsers.
+
 **MULTIPLE INSTANCES**
 
 In version 1, the plugin shares some settings and data across color picker instances causing unexpected issues when there are many color inputs in a single page. This issue has been addressed by attaching each data and settings to their respective input element using jQuery data feature.
