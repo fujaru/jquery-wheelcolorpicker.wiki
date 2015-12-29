@@ -35,7 +35,7 @@ string hsvToRgb(number h, number s, number v)
 Convert HSV values to RGB.
 
 **Example**
-```
+```javascript
 $.fn.wheelColorPicker.hsvToRgb(0.8, 0.6, 1);
 /*
 return: {
@@ -43,6 +43,7 @@ return: {
   g: 0.4,
   r: 0.8800000000000003
 }
+*/
 ```
 
 ### rgbToHsv
