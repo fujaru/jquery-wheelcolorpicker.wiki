@@ -12,20 +12,20 @@ string colorToStr(object color, string format)
 Convert color object to string in specified format.
 
 Available formats to be passed to `format` parameter:
-`hex` Sequence of RGB values in hex. E.g. `ffffff`
-`css` CSS color format. E.g. `#ffffff`
-`rgb` Set of RGB values ranging from 0 to 255. E.g. `rgb(255,255,255)`
-`rgb%` Set of RGB values in percentages. E.g. `rgb(100%,100%,100%)`
-`rgba` Set of RGB values with alpha. E.g. `rgba(255,255,255,1)`
-`rgba%` Similar to rgb% with alpha. E.g. `rgba(100%,100%,100%,100%)`
-`hsv` Set of HSV values with Hue in degree and SV ranging from 0 to 1. E.g. `hsv(360,0,1)`
-`hsv%` Set of HSV values with SV in percentages. E.g. `hsv(100%,0%,100%)`
-`hsva` Similar to hsv with alpha. E.g. `hsva(360,0,1,1)`
-`hsva%` Similar to hsv% with alpha. E.g. `hsva(100%,0%,100%,100%)`
-`hsb` Similar to hsv.
-`hsb%` Similar to hsb%.
-`hsba` Similar to hsva.
-`hsba%` Similar to hsba%.
+<br />`hex` Sequence of RGB values in hex. E.g. `ffffff`
+<br />`css` CSS color format. E.g. `#ffffff`
+<br />`rgb` Set of RGB values ranging from 0 to 255. E.g. `rgb(255,255,255)`
+<br />`rgb%` Set of RGB values in percentages. E.g. `rgb(100%,100%,100%)`
+<br />`rgba` Set of RGB values with alpha. E.g. `rgba(255,255,255,1)`
+<br />`rgba%` Similar to rgb% with alpha. E.g. `rgba(100%,100%,100%,100%)`
+<br />`hsv` Set of HSV values with Hue in degree and SV ranging from 0 to 1. E.g. `hsv(360,0,1)`
+<br />`hsv%` Set of HSV values with SV in percentages. E.g. `hsv(100%,0%,100%)`
+<br />`hsva` Similar to hsv with alpha. E.g. `hsva(360,0,1,1)`
+<br />`hsva%` Similar to hsv% with alpha. E.g. `hsva(100%,0%,100%,100%)`
+<br />`hsb` Similar to hsv.
+<br />`hsb%` Similar to hsb%.
+<br />`hsba` Similar to hsva.
+<br />`hsba%` Similar to hsba%.
 
 ### hsvToRgb
 `since 2.0`
