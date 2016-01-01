@@ -9,6 +9,7 @@ Contents
 3. [[Getting Started]]
   1. [[Installation|Getting-Started#installation]]
   2. [[Usage|Getting-Started#usage]]
+  3. [[Performance Tweak|Getting-Started#performance-tweak]]
 4. [[Supported Browsers]]
 5. [[Plugin Documentation|Documentation]]
   1. [[Options|Plugin:Options]]
