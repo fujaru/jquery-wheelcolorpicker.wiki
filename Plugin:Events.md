@@ -26,7 +26,7 @@ $(elm).on('blur', function);
 ```
 The blur event is sent to an element when it loses focus.
 
-**Note:** the blur event is currently buggy on color picker with `layout="popup"`, where it receives blur event when user clicks on the popup (moving sliders).
+**Note:** the blur event is currently buggy on color picker with `layout="popup"`, where it receives blur event when user clicks on the popup (moving sliders). Also, this feature does not work with jQuery 1.8+.
 
 ### sliderdown
 `since 2.2`<br />
