@@ -38,3 +38,18 @@ Add the following javascript code to attach a color picker to the input element 
 ```
 
 That's it!
+
+
+Performance Tweak
+-----------------
+
+If you are targeting lower-end devices, it is possible to speed up performance by reducing quality or completely disable dynamic slider gradients.
+
+```js
+$(function() {
+    $('#ColorInput').wheelColorPicker({
+        quality: 0.2, // Reduce gradient details to the lowest acceptable value
+        live: false // Disable dynamic slider gradients
+    });
+});
+```
