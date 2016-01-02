@@ -1,5 +1,9 @@
 The new version 2 introduces various fixes over issues which persisted on version 1.
 
+**SNAP OPTION** `since 2.5`
+
+Allow snapping on top, center, or bottom of the slider.
+
 **TOUCH SUPPORT** `since 2.4`
 
 Wheel color picker is now usable on touch browsers.
