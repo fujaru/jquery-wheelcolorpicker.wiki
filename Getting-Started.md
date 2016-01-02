@@ -40,8 +40,10 @@ Add the following javascript code to attach a color picker to the input element 
 That's it!
 
 
-Performance Tweak
------------------
+Tips
+----
+
+#### Performance Tweak
 
 If you are targeting lower-end devices, it is possible to speed up performance by reducing quality or completely disable dynamic slider gradients.
 
@@ -52,4 +54,11 @@ $(function() {
         live: false // Disable dynamic slider gradients
     });
 });
+```
+
+#### Easily Select White
+
+Have trouble selecting pure white color? Try enabling `snap` option.
+```html
+    <input type="text" data-wheelcolorpicker data-wcp-snap="true" />
 ```
