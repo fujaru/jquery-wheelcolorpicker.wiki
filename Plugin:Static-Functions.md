@@ -1,8 +1,10 @@
 Static Functions
 ----------------
 
-Static functions can be called from without selecting any jQuery object. The syntax is:
-`$.fn.wheelColorPicker.staticFunctionName()`
+Static functions can be called without selecting any jQuery object. The syntax is:
+```javascript
+$.fn.wheelColorPicker.staticFunctionName()
+```
 
 ### colorToStr
 `since 2.0`
