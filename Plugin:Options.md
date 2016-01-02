@@ -14,17 +14,12 @@ $(elm).wheelColorPicker( options )
 ```
 where `option1` and `option2` (and so on) are option names you could find below.
 
-**3. To set multiple options later:** `since 3.0`
-```js
-$(elm).wheelColorPicker( 'setOptions', options )
-```
-
-**4. To set one option value:**
+**3. To set one option value:**
 ```js
 $(elm).wheelColorPicker( 'optionName', value )
 ```
 
-**5. To get option value:**
+**4. To get option value:**
 ```js
 $(elm).wheelColorPicker( 'optionName' )
 ```
