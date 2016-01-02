@@ -1,0 +1,135 @@
+Options
+-------
+
+There are various way to get or set options.
+
+**1. To set multiple options at initialization:**
+```js
+$(elm).wheelColorPicker( options )
+``` 
+
+**2. To set options via HTML:**
+```html
+<input type="text" data-wheelcolorpicker data-wcp-option1="value" data-wcp-option2="value" />
+```
+where `option1` and `option2` (and so on) are option names you could find below.
+
+**3. To set one option value:**
+```js
+$(elm).wheelColorPicker('optionName', value)
+```
+
+**4. To get option value:**
+```js
+$(elm).wheelColorPicker('optionName')
+```
+
+***
+
+### format
+`since 1.x`<br />
+`string` Color naming style. See [colorToStr](#colortostr) for all available formats.
+
+### live 
+`since 2.0`<br />
+`boolean` Enable dynamic slider gradients.
+
+### preview
+`since 1.x`<br />
+`boolean` Enable live color preview on input field
+
+### userinput 
+`deprecated by 2.0`<br />
+`boolean` Enable picking color by typing directly. Instead of using this option, please use `readonly="readonly"` attribute on the input field.
+
+### validate 
+`deprecated by 2.0`<br />
+`boolean` When userinput is enabled, always convert the input value to a specified format. This option is deprecated. use autoConvert instead.
+
+### autoConvert 
+`todo`<br />
+`boolean` Automatically convert inputted value to speified format.
+
+### color 
+`deprecated by 2.0`<br />
+`mixed` Initial value in any of supported color value format or as an object. Setting this value will override the current input value.
+
+### alpha 
+`deprecated by 2.0`<br />
+`boolean` Force the color picker to use alpha value despite its selected color format. This option is deprecated. Use sliders = "a" instead.
+
+### inverseLabel 
+`deprecated by 2.0`<br />
+`boolean` use inverse color for input label instead of black/white color.
+
+### preserveWheel
+`since 1.x`<br />
+`boolean` preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1.
+
+### cssClass 
+`since 2.0`<br />
+`string` CSS Classes to be added to the color picker. Separated by space.
+
+### width 
+`todo`<br />
+`mixed` Color picker width, either in px or 'stretch' to fit the input width. If null then the default CSS size will be used.
+
+### height 
+`todo`<br />
+`integer` Color picker height in px. If null then the default CSS size will be used.
+
+### layout 
+`since 2.0`<br />
+`string [block|popup]`
+Layout mode.
+
+### hideKeyboard
+`since 2.4`<br />
+`boolean`
+Keep input blurred to avoid on screen keyboard appearing. This option is useful for mobile browser, but desktop user will not be able to type on the input element if this option is enabled.
+
+### animDuration 
+`since 2.0`<br />
+Number Duration for transitions such as fade-in and fade-out.
+
+### quality 
+`since 2.0`<br />
+`number` Rendering details quality. The normal quality is 1. Setting less than 0.2 may make the sliders ugly, while setting the value too high might affect performance.
+
+### sliders 
+`since 2.0`<br />
+`string [whsvrgbap]` String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
+
+`w` color wheel<br />
+`h` hue slider<br />
+`s` saturation slider<br />
+`v` value slider<br />
+`r` red slider<br />
+`g` green slider<br />
+`b` blue slider<br />
+`a` alpha slider<br />
+`p` color preview<br />
+
+### showSliderLabel 
+`todo`<br />
+`boolean` Show labels for each slider.
+
+### showSliderValue 
+`todo`<br />
+`boolean` Show numeric value of each slider.
+
+### rounding
+`since 2.3`<br />
+`number` Round the alpha value to N decimal digits. Default is 2. Set -1 to disable rounding.
+
+### htmlOptions
+`since 2.3`<br />
+`boolean` Load options from HTML attributes. To set options using HTML attributes, prefix these options with 'data-wcp-' as attribute names.
+
+### snap
+`since 2.5`<br />
+`boolean` Snap color wheel and slider position on 0.0, 0.5, and 1.0.
+
+### snapTolerance
+`since 2.5`<br />
+`number` Snap if slider position falls within defined tolerance value. For example, setting snapTolerance to 0.05 will snap slider position between 0.45 and 0.55 to 0.5.
