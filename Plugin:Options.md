@@ -125,3 +125,11 @@ Number Duration for transitions such as fade-in and fade-out.
 ### htmlOptions
 `since 2.3`<br />
 `boolean` Load options from HTML attributes. To set options using HTML attributes, prefix these options with 'data-wcp-' as attribute names.
+
+### snap
+`since 2.5`<br />
+`boolean` Snap color wheel and slider position on 0.0, 0.5, and 1.0.
+
+### snapTolerance
+`since 2.5`<br />
+`number` Snap if slider position falls within defined tolerance value. For example, setting snapTolerance to 0.05 will snap slider position between 0.45 and 0.55 to 0.5.
