@@ -43,6 +43,14 @@ That's it!
 Tips
 ----
 
+#### Shorthand Plugin Name
+
+If calling plugin function name `wheelColorPicker()` over and over again feels too long, you could make a shorthand name of it. Let's say we want to simply call it "wcp":
+```javascript
+$.fn.wcp = $.fn.wheelColorPicker();
+$('#ColorInput').wcp('color'); // Now you can simply use wcp()
+```
+
 #### Performance Tweak
 
 If you are targeting lower-end devices, it is possible to speed up performance by reducing quality or completely disable dynamic slider gradients.
