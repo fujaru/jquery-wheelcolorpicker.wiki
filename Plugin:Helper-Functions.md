@@ -1,9 +1,9 @@
-Static Functions
+Helper Functions
 ----------------
 
-Static functions can be called without selecting any jQuery object. The syntax is:
+Helper functions can be called without selecting any jQuery object. The syntax is:
 ```javascript
-$.fn.wheelColorPicker.staticFunctionName()
+$.fn.wheelColorPicker.functionName()
 ```
 
 ### colorToStr
