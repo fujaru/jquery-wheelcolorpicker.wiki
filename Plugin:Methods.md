@@ -100,11 +100,12 @@ $(elm).wheelColorPicker('show')
 Show the color picker dialog. This function is only applicable to popup mode color picker layout.
 
 ### staticInit
-`since 2.0`
+`since 2.0` `obsolete by 3.0`
 ```
-void $(elm).wheelColorPicker('staticInit)
+void $(elm).wheelColorPicker('staticInit')
 ```
 Initialization for all color pickers. This function is called automatically during initialization of any first color picker. No need to call this function explicitly.
+On version 3.0, this function is moved to `$.fn.wheelColorPicker.ColorPicker.init()`
 
 ### updateSelection
 `since 1.x` `deprecated by 2.0`
