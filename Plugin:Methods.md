@@ -153,4 +153,4 @@ $(elm).wheelColorPicker('updateSliders');
 ```
 $(elm).wheelColorPicker('updateSliders')
 ```
-Update slider positions.
+Update sliders cursor to match selected color.
