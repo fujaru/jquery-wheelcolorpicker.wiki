@@ -7,7 +7,7 @@ $(elm).wheelColorPicker('methodName', arg1, arg2, ...)
 ```
 
 **Setters/getters** `since 3.0`<br />
-Since version 3.0, setter and getters (methods prefixed with "set" or "get") can be called in the same way as setting option values.
+Since version 3.0, setter and getters (methods prefixed with "set" or "get") can be treated as options.
 ```js
 // Two ways to call setValue
 $(elm).wheelColorPicker('setValue', '#ff0088');
