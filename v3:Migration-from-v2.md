@@ -18,3 +18,23 @@ $('#toggle-btn').click(function() {
     $('#color-input').wheelColorPicker('sliders', sliders);
 }
 ```
+
+## Obsolete Methods
+
+#### color
+Calling the color() method will now trigger `setColor()` or `getColor()`. Previously, this method used to accept color string (e.g. "#ff0000"). However, both setColor() and getColor() works with color object.
+
+If you use `color` method to set value, e.g.
+```js
+$(elm).wheelColorPicker('color', '#ff0000');
+```
+no changes are necessary since `setColor()` now also accepts color string to accomodate this transition.
+
+If you use `color` method to get value, e.g.
+```js
+var color = $(elm).wheelColorPicker('color'); // '#ff0000'
+```
+please use `getValue()` instead.
+```js
+var color = $(elm).wheelColorPicker('getValue');
+```
