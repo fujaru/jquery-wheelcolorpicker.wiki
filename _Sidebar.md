@@ -15,7 +15,7 @@ Contents
   1. [[Options|Plugin:Options]]
   2. [[Methods|Plugin:Methods]]
   3. [[Events|Plugin:Events]]
-  4. [[Static Functions|Plugin:Static-Functions]]
+  4. [[Helper Functions|Plugin:Helper-Functions]]
 6. [[Theming and CSS|Theming]]
 7. [[Developer Documentation]]
   1. [Internal Data](Developer-Documentation#internal-data)
