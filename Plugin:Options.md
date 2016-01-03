@@ -27,7 +27,7 @@ $(elm).wheelColorPicker( 'optionName' )
 ***
 
 ### alpha 
-`deprecated by 2.0`<br />
+`deprecated by 2.0` `obsolete by 3.0`<br />
 `boolean` Force the color picker to use alpha value despite its selected color format. This option is deprecated. Use sliders = "a" instead.
 
 ### animDuration 
