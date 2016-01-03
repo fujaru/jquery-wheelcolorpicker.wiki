@@ -23,7 +23,7 @@ Contents
   3. [Internal Functions](Developer-Documentation#internal-functions)
   4. [Internal Event Handlers](Developer-Documentation#internal-event-handlers)
 8. [[Developer Tools]]
-9. [Migration from v1](Migration)
+9. [Migration from v1](v2:Migration from v1)
 
 ### Version 2
 * [[What's New|v2:What's-New]]
