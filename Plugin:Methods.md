@@ -78,6 +78,18 @@ $(elm).wheelColorPicker('redrawSliders' [, string sliders [, boolean force]])
 
 ### setColor
 `since 2.0`
+```js
+$(elm).wheelColorPicker( 'setColor', object color )
+```
+Set color by specifying component values. Supported color object values are set of RGB(A), HSV(A), or A only.
+```js
+// Sets RGB(A)
+{ r: 1, g: 0.5, b: 0.5 }
+// Sets HSV(A)
+{ h: 0.25, s: 1, v: 0.5 }
+// Change alpha only to existing color
+{ a: 0.8 }
+```
 
 ### setHsv
 `since 2.0`
