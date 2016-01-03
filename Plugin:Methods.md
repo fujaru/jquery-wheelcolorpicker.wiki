@@ -28,11 +28,13 @@ $(elm).wheelColorPicker('alpha' [, number value])
 This function is made to maintain compatibility with deprecated alpha option.
 
 ### color
-`since 1.x` `deprecated by 2.0`
+`since 1.x` `deprecated by 2.0` `obsolete by 3.0`
 ```
 $(elm).wheelColorPicker('color' [, string value])
 ```
 Get/set color. This function is deprecated. To get color, use `getValue()` and to set color, use `setValue()` instead of this function.
+
+**Note:** Since version 3.0, invoking the above code as getter will return color object instead of string.
 
 ### destroy
 `since 1.x`
