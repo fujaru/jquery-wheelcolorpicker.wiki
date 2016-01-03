@@ -1,0 +1,1 @@
+This page has been renamed to [[v2:Migration from v1]].
