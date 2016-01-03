@@ -21,7 +21,7 @@ $(elm).wheelColorPicker('value');
 - - - - -
 
 ### alpha
-`since 2.0` `deprecated by 2.0`
+`since 2.0` `deprecated by 2.0` `obsolete by 3.0`
 ```
 $(elm).wheelColorPicker('alpha' [, number value])
 ```
