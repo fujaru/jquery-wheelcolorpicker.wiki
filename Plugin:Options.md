@@ -108,7 +108,9 @@ Layout mode.
 
 ### sliders 
 `since 2.0`<br />
-`string [whsvrgbap]` String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. Note that the order of letters does not affect the slider positions.
+`string [whsvrgbap]` String combination of sliders. If null then the color picker will show default values, which is "wvp" for normal color or "wvap" for color with alpha value. 
+
+Since version 3.0 the order of letters affects slider positions.
 
 `w` color wheel<br />
 `h` hue slider<br />
