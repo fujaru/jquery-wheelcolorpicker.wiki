@@ -73,8 +73,10 @@ Layout mode.
 `boolean` Enable dynamic slider gradients.
 
 ### preserveWheel
-`since 1.x`<br />
-`boolean` preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1.
+`since 1.x` `deprecated by 3.0`<br />
+`boolean` preserve color wheel shade when slider position changes. If set to true, changing color wheel from black will reset selectedColor.val (shade) to 1. 
+
+**Note:** This option is deprecated by 3.0 since it has similar functionality as `live` option.
 
 ### preview
 `since 1.x`<br />
