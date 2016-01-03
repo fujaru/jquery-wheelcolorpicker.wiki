@@ -65,7 +65,13 @@ $(elm).wheelColorPicker('init')
 Initialize wheel color picker. There's no need to explicitly call init function as this function is automatically called during first time `$(elm).wheelColorPicker([options])` is executed.
 
 ### redrawSliders
-`since 2.0`
+`since 3.0`
+```
+$(elm).wheelColorPicker('redrawSliders' [, boolean force])
+```
+
+### redrawSliders
+`since 2.0` `deprecated by 3.0`
 ```
 $(elm).wheelColorPicker('redrawSliders' [, string sliders [, boolean force]])
 ```
