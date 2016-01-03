@@ -17,7 +17,7 @@ Contents
   3. [[Events|Plugin:Events]]
   4. [[Helper Functions|Plugin:Helper-Functions]]
 6. [[Theming and CSS|Theming]]
-7. [[v2:Developer Documentation]]
+7. [[Developer Documentation|v2:Developer-Documentation]]
   1. [[Internal Data|v2:Developer-Documentation#internal-data]]
   2. [[Internal Properties|v2:Developer-Documentation#internal-properties]]
   3. [[Internal Functions|v2:Developer-Documentation#internal-functions]]
