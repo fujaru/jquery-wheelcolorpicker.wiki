@@ -1,1 +1,1 @@
-This page has been renamed to [Plugin:Helper Functions].
+This page has been renamed to [[Plugin:Helper Functions]].
