@@ -4,7 +4,7 @@ Methods
 Methods can be called by first selecting jQuery objects. The syntax is:
 `$(elm).wheelColorPicker('methodName', arg1, arg2, ...)`
 
-**Setters/getters** `since 3.0`
+**Setters/getters** `since 3.0`<br />
 Since version 3.0, setter and getters (methods prefixed with "set" or "get") can be called in the same way as setting option values.
 ```js
 // Two ways to call setValue
