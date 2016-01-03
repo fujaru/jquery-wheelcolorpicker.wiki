@@ -1,0 +1,1 @@
+This page has been renamed to [[v2:Developer Documentation]].
