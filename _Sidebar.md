@@ -17,11 +17,11 @@ Contents
   3. [[Events|Plugin:Events]]
   4. [[Helper Functions|Plugin:Helper-Functions]]
 6. [[Theming and CSS|Theming]]
-7. [[Developer Documentation]]
-  1. [Internal Data](Developer-Documentation#internal-data)
-  2. [Internal Properties](Developer-Documentation#internal-properties)
-  3. [Internal Functions](Developer-Documentation#internal-functions)
-  4. [Internal Event Handlers](Developer-Documentation#internal-event-handlers)
+7. [[v2:Developer Documentation]]
+  1. [[Internal Data|v2:Developer-Documentation#internal-data]]
+  2. [[Internal Properties|v2:Developer-Documentation#internal-properties]]
+  3. [[Internal Functions|v2:Developer-Documentation#internal-functions]]
+  4. [[Internal Event Handlers|v2:Developer-Documentation#internal-event-handlers]]
 8. [[Developer Tools]]
 9. [[Migration from v1|v2:Migration from v1]]
 
