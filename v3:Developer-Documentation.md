@@ -1,3 +1,10 @@
+### Debugging
+
+Since version 3, all instance-specific data are contained within ColorPicker object. Reference to this object is assigned to input data(). To retrieve this object for inspecting, use the following:
+```js
+var instance = $(input).data('jQWCP.instance');
+```
+
 ### WCP
 
 `WCP` is an alias to $.fn.WheelColorPicker.
@@ -15,7 +22,7 @@ Coordinates of the top left of the page. Use this origin to calculate absolute p
 var top = WCP.ORIGIN.top + elm.getBoundingClientRect().top;
 ```
 
-### Static (i.e. Global) Members
+### Static Members
 
 There is no actual static concept in JavaScript. In this case the term *static* refers to variables/functions defined directly on ColorPicker class, instead of `prototype` object.
 
@@ -27,7 +34,7 @@ Reference to global color picker widget (popup).
 
 Reference to overlay DOM element (overlay for global popup).
 
-### Static (i.e. Global) Methods
+### Static Methods
 
 **WCP.ColorPicker.init**
 
@@ -36,6 +43,30 @@ Initialize color picker globally.
 **WCP.ColorPicker.createWidget**
 
 Create color picker widget DOM structure.
+
+### ColorPicker Members
+
+The following lists ColorPicker class members which is intended for internal use.
+
+**WCP.ColorPicker.options**
+
+Plugin options for the color picker, extended from `WCP.defaults`.
+
+**WCP.ColorPicker.input**
+
+Reference to input DOM element.
+
+**WCP.ColorPicker.widget**
+
+Reference to widget DOM element, either to global popup widget or private inline block. In case layout is "popup", this value would be the same as static `WCP.ColorPicker.widget`.
+
+**WCP.ColorPicker.color**
+
+Selected color object.
+
+**WCP.ColorPicker.lastValue**
+
+Stores last input value when input is just focused.
 
 ### Event Handlers
 
