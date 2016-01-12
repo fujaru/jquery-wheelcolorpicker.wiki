@@ -35,11 +35,11 @@ $(elm).wheelColorPicker( 'optionName' )
 Number Duration for transitions such as fade-in and fade-out.
 
 ### autoConvert 
-`todo`<br />
+`NOT IMPLEMENTED`<br />
 `boolean` Automatically convert inputted value to speified format.
 
 ### color 
-`deprecated by 2.0`<br />
+`deprecated by 2.0` `obsolete by 3.0`<br />
 `mixed` Initial value in any of supported color value format or as an object. Setting this value will override the current input value.
 
 ### cssClass 
@@ -90,21 +90,13 @@ Layout mode.
 `since 2.3`<br />
 `number` Round the alpha value to N decimal digits. Default is 2. Set -1 to disable rounding.
 
-### showSliderLabel 
-`todo`<br />
+### sliderLabel 
+`NOT IMPLEMENTED`<br />
 `boolean` Show labels for each slider.
 
-### showSliderValue 
-`todo`<br />
+### sliderValue 
+`NOT IMPLEMENTED`<br />
 `boolean` Show numeric value of each slider.
-
-### snap
-`since 2.5`<br />
-`boolean` Snap color wheel and slider position on 0.0, 0.5, and 1.0.
-
-### snapTolerance
-`since 2.5`<br />
-`number` Snap if slider position falls within defined tolerance value. For example, setting snapTolerance to 0.05 will snap slider position between 0.45 and 0.55 to 0.5.
 
 ### sliders 
 `since 2.0`<br />
@@ -121,6 +113,14 @@ Since version 3.0 the order of letters affects slider positions.
 `b` blue slider<br />
 `a` alpha slider<br />
 `p` color preview<br />
+
+### snap
+`since 2.5`<br />
+`boolean` Snap color wheel and slider position on 0.0, 0.5, and 1.0.
+
+### snapTolerance
+`since 2.5`<br />
+`number` Snap if slider position falls within defined tolerance value. For example, setting snapTolerance to 0.05 will snap slider position between 0.45 and 0.55 to 0.5.
 
 ### userinput 
 `deprecated by 2.0`<br />
