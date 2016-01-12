@@ -85,13 +85,19 @@ Initialize wheel color picker. There's no need to explicitly call init function 
 ### redrawSliders
 `since 3.0`
 ```js
-$(elm).wheelColorPicker('redrawSliders' [, boolean force])
+$(elm).wheelColorPicker( 'redrawSliders' [, boolean force] )
 ```
 
 ### redrawSliders
 `since 2.0` `deprecated by 3.0`
 ```js
-$(elm).wheelColorPicker('redrawSliders' [, string sliders [, boolean force]])
+$(elm).wheelColorPicker( 'redrawSliders' [, string sliders [, boolean force]] )
+```
+
+### refreshWidget
+`since 3.0`
+```js
+$(elm).wheelColorPicker( 'refreshWidget' )
 ```
 
 ### setAlpha
