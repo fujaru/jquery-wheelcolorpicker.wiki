@@ -13,3 +13,11 @@ Changes at a glance:
 **SLIDERS ARRANGEMENT**
 
 It is now possible to rearrange the position of sliders by specifying `options.sliders` value in a specific order. For example, `whsvp` and `phwsv` now yield different result.
+
+**RESIZEABLE COLOR PICKER**
+
+The color picker can now be programmatically resized, and the sliders will adjust to it.
+
+**NO EXTERNAL IMAGES REQUIRED**
+
+All images are now either switched to pure CSS rules, generated on the fly, or embedded in CSS file. Hence less file dependencies and browser requests. Using pure CSS rules and efficiently generating images on the fly also allows reduced total file size.
