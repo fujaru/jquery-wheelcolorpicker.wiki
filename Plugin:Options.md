@@ -32,11 +32,15 @@ $(elm).wheelColorPicker( 'optionName' )
 
 ### animDuration 
 `since 2.0`<br />
-Number Duration for transitions such as fade-in and fade-out.
+`number` Duration for transitions such as fade-in and fade-out.
 
 ### autoConvert 
 `NOT IMPLEMENTED`<br />
 `boolean` Automatically convert inputted value to speified format.
+
+### autoResize
+`since 3.0`<br />
+`boolean` Automatically resize container width. If set to `false`, you could manually adjust size with CSS.
 
 ### color 
 `deprecated by 2.0` `obsolete by 3.0`<br />
@@ -71,6 +75,14 @@ Layout mode.
 ### live 
 `since 2.0`<br />
 `boolean` Enable dynamic slider gradients.
+
+### mobile
+`since 3.0`<br />
+`boolean` Display mobile-friendly layout when opened in mobile device.
+
+### mobileWidth
+`since 3.0`<br />
+`number` Max screen width to use mobile layout instead of default one.
 
 ### preserveWheel
 `since 1.x` `deprecated by 3.0`<br />
