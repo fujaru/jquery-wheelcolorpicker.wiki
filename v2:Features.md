@@ -55,22 +55,6 @@ This plugin includes color conversion utilities such as:
 3. **Color Object to String** conversion `$.fn.wheelColorPicker.colorToStr({ r:1, g:1, b:1 })`
 4. **Color String to Object** conversion `$.fn.wheelColorPicker.strToColor("#ffffff")`
 
-Planned Features
-----------------
-
-There are new features which are listed to be implemented in the near-future releases.
-
-**ADJUSTABLE COLOR PICKER SIZE**
-
-The color picker size can be adjusted with two options:
-
-*   **fixed** size in width x height px
-*   **stretch** the width to be the same as it's corresponding input element
-
-**RESIZEABLE COLOR PICKER**
-
-Enables user to resize color picker so they can pick the color more precisely.
-
 Supported Browsers
 ------------------
 This plugin is supported in the following browsers:
