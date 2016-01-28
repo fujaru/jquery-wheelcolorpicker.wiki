@@ -23,14 +23,18 @@ Second, on your html page, add these lines to the `<head>` section:
 ```
 If your website has dark color scheme, you may wish to use `wheelcolorpicker.dark.css` file instead of `wheelcolorpicker.css`
 
+#### HTML way
+
+Since version 2.3, you could initialize wheel color picker without having to write any javascript code.
+
 Create an `input` element. Add `data-wheelcolorpicker` attribute to attach a color picker when user focus the input.
 ```html
     <input type="text" name="color" id="ColorInput" value="#ff0000" data-wheelcolorpicker />
 ```
 
-#### For version 2.2 or earlier
+#### Javascript way
 
-Add the following javascript code to attach a color picker to the input element (commonly in `<head>` section):
+Another way to initialize color picker is by adding the following javascript code to attach a color picker to the input element (commonly in `<head>` section):
 ```js
     $(function() {
         $('#ColorInput').wheelColorPicker();
