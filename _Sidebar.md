@@ -5,7 +5,8 @@ Contents
 
 ### Documentation
 1. [[Features|v3:Features]]
-2. [Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
+2. [[What's New|v3:What's-New]]
+3. [Live Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
 3. [[Getting Started]]
   1. [[Installation|Getting-Started#installation]]
   2. [[Usage|Getting-Started#usage]]
