@@ -20,4 +20,6 @@ The color picker can now be programmatically resized, and the sliders will adjus
 
 **NO EXTERNAL IMAGES REQUIRED**
 
+Now you only need two files: `jquery.wheelcolorpicker.js` and `wheelcolorpicker.css`. That's all you need.
+
 All images are now either switched to pure CSS rules, generated on the fly, or embedded in CSS file. Hence less file dependencies and browser requests. Using pure CSS rules and efficiently generating images on the fly also allows reduced total file size.
