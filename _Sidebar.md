@@ -26,4 +26,5 @@ Contents
 9. [[Migration from v1|v2:Migration from v1]]
 
 ### Version 2
+* [[Features|v2:Features]]
 * [[What's New|v2:What's-New]]
