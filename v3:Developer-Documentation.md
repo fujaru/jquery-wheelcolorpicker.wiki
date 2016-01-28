@@ -5,9 +5,13 @@ Since version 3, all instance-specific data are contained within ColorPicker obj
 var instance = $(input).data('jQWCP.instance');
 ```
 
+---
+
 ### WCP
 
 `WCP` is an alias to $.fn.WheelColorPicker.
+
+---
 
 ### Static Objects and Flags
 
@@ -21,6 +25,7 @@ Coordinates of the top left of the page. Use this origin to calculate absolute p
 ```js
 var top = WCP.ORIGIN.top + elm.getBoundingClientRect().top;
 ```
+---
 
 ### Static Members
 
@@ -33,6 +38,8 @@ Reference to global color picker widget (popup).
 **WCP.ColorPicker.overlay**
 
 Reference to overlay DOM element (overlay for global popup).
+
+---
 
 ### Static Methods
 
@@ -47,6 +54,8 @@ Create color picker widget DOM structure.
 **WCP.ColorPicker.getWheelDataUrl**
 
 Render a color wheel and return the image as data url.
+
+---
 
 ### ColorPicker Members
 
@@ -71,6 +80,8 @@ Selected color object.
 **WCP.ColorPicker.lastValue**
 
 Stores last input value when input is just focused.
+
+---
 
 ### Event Handlers
 
@@ -129,3 +140,7 @@ Prepare runtime widget data.
 **WCP.Handler.widget_mousedown_popup**
 
 Prevent loss of focus of the input causing the dialog to be hidden because of input blur event.
+
+**WCP.Handler.window_resize**
+
+Adjust block widgets when window is resized.
