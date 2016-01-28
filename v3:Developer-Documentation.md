@@ -44,6 +44,10 @@ Initialize color picker globally.
 
 Create color picker widget DOM structure.
 
+**WCP.ColorPicker.getWheelDataUrl**
+
+Render a color wheel and return the image as data url.
+
 ### ColorPicker Members
 
 The following lists ColorPicker class members which is intended for internal use.
