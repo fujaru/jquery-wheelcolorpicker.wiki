@@ -1,4 +1,4 @@
-## Options Changed
+## Changed Options
 
 ### validate
 Previously, `validate` options is set to automatically format the input value. The option is now split into two options: `validate` and `autoFormat`.
