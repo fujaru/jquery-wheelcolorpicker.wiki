@@ -50,7 +50,7 @@ The new plugin now has 7 sliders which can be displayed/hidden individually. The
 
 For example, to have the **color wheel**, **value**, and **alpha** slider, use `$(input).wheelColorPicker('sliders', 'wva');`
 
-More information about the `sliders` option can be viewed [here](Documentation#sliders);
+More information about the `sliders` option can be viewed [here](Plugin:Options#sliders).
 
 ## Deprecated Options
 
