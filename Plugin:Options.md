@@ -140,4 +140,4 @@ Since version 3.0 the order of letters affects slider positions.
 
 ### validate 
 `deprecated by 2.0` `reintroduced in 3.0`<br />
-`boolean` When userinput is enabled, force the value to be a valid format. If user input an invalid color, the value will be reverted to last valid color. See also [autoFormat](#autoFormat) option.
+`boolean` When userinput is enabled, force the value to be a valid format. If user input an invalid color, the value will be reverted to last valid color. See also [autoFormat](#autoformat) option.
