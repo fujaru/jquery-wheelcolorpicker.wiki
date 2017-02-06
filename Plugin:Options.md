@@ -52,7 +52,7 @@ $(elm).wheelColorPicker( 'optionName' )
 
 ### format
 `since 1.x`<br />
-`string` Color naming style. See [colorToStr](#colortostr) for all available formats.
+`string` Color naming style. See [colorToStr](Plugin:Methods#colortostr) for all available formats.
 
 ### hideKeyboard
 `since 2.4`<br />
