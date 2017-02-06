@@ -14,3 +14,11 @@ When `validate` in v1 is set to `false`, set the following options in v3:
 validate: false,
 autoFormat: false
 ```
+
+## Deprecated Options
+
+### preserveWheel
+The option has been renamed to `live`. Please note that the value is inversed.
+
+When `preserveWheel` in v1 is set to `true`, set `live` to `false`.
+When `preserveWheel` in v1 is set to `false`, set `live` to `true`.
