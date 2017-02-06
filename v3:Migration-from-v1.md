@@ -19,6 +19,39 @@ validate: false,
 autoFormat: false
 ```
 
+## Obsolete Options
+
+### color
+Individual color channel values are now consistently stored as an object. By implementing this way we now have several alternatives to retrieve and set color values:
+
+**Set color value**
+
+To set the color, Use `$(input).wheelColorPicker('setValue', value)` instead.
+
+Alternatives:
+
+1. Use `$(input).wheelColorPicker('setRgb', r, g, b)` to set color using RGB colors.
+2. Use `$(input).wheelColorPicker('setRgba', r, g, b, a)` to set color using RGB colors with alpha value.colors.
+3. Use `$(input).wheelColorPicker('setHsv', h, s, v)` to set color using HSV colors.
+4. Use `$(input).wheelColorPicker('setHsva', h, s, v, a)` to set color using HSV colors with alpha value.
+5. Use `$(input).wheelColorPicker('setAlpha', a)` to set only the alpha value.
+6. Use `$(input).wheelColorPicker('setColor', object)` to set color using either RGB(A) or HSV(A) as an object.
+
+**Get color value**
+
+To retrieve color, use `$(input).wheelColorPicker('getValue', format)` instead.
+
+Alternatives:
+
+1. Use `$(input).wheelColorPicker('getColor') to get all color components (RGBHSVA) in a JS object.
+
+### alpha
+The new plugin now has 7 sliders which can be displayed/hidden individually. The alpha slider is one of them, which can be set using `sliders` option.
+
+For example, to have the **color wheel**, **value**, and **alpha** slider, use `$(input).wheelColorPicker('sliders', 'wva');`
+
+More information about the `sliders` option can be viewed [here](Documentation#sliders);
+
 ## Deprecated Options
 
 ### preserveWheel
