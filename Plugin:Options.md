@@ -34,7 +34,7 @@ $(elm).wheelColorPicker( 'optionName' )
 `since 2.0`<br />
 `number` Duration for transitions such as fade-in and fade-out.
 
-### autoConvert 
+### autoFormat 
 `since 3.0`<br />
 `boolean` Automatically convert inputted value to speified format.
 
