@@ -103,7 +103,7 @@ $(elm).wheelColorPicker( 'refreshWidget' )
 ### setAlpha
 `since 2.0`
 ```js
-$(elm).wheelColorPicker( 'setAlpha', number value )
+$(elm).wheelColorPicker( 'setAlpha', number value, boolean updateInput = true )
 ```
 Set alpha value.
 
@@ -125,14 +125,14 @@ Set color by specifying component values. Supported color object values are set 
 ### setHsv
 `since 2.0`
 ```js
-$(elm).wheelColorPicker( 'setHsv', number h, number s, number v )
+$(elm).wheelColorPicker( 'setHsv', number h, number s, number v, boolean updateInput = true )
 ```
 Set color using HSV combination. Each HSV component is a number between 0 to 1.
 
 ### setHsva
 `since 2.0`
 ```js
-$(elm).wheelColorPicker( 'setHsva', number h, number s, number v, number a )
+$(elm).wheelColorPicker( 'setHsva', number h, number s, number v, number a, boolean updateInput = true )
 ```
 Set color using HSVA combination. Each HSVA component is a number between 0 to 1.
 
@@ -146,21 +146,21 @@ Set multiple options to the color picker. if htmlOptions is set to true, options
 ### setRgb
 `since 2.0`
 ```js
-$(elm).wheelColorPicker( 'setRgb', number r, number g, number b )
+$(elm).wheelColorPicker( 'setRgb', number r, number g, number b, boolean updateInput = true] )
 ```
 Set color using RGB combination. Each RGB component is a number between 0 to 1.
 
 ### setRgba
 `since 2.0`
 ```js
-$(elm).wheelColorPicker( 'setRgba', number r, number g, number b, number a )
+$(elm).wheelColorPicker( 'setRgba', number r, number g, number b, number a, boolean updateInput = true] )
 ```
 Set color using RGBA combination. Each RGBA component is a number between 0 to 1.
 
 ### setValue
 `since 1.x`
 ```js
-$(elm).wheelColorPicker('setValue', string value)
+$(elm).wheelColorPicker('setValue', string value, boolean updateInput = true] )
 ```
 Set color value by providing string. Various formats are accepted. See strToColor() for available formats.
 
