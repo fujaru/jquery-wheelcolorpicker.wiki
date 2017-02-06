@@ -19,6 +19,10 @@ $('#toggle-btn').click(function() {
 }
 ```
 
+### autoConvert
+
+The option has been renamed to `autoFormat`.
+
 ## Obsolete Methods
 
 #### color
