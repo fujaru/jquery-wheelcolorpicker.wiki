@@ -1,3 +1,7 @@
+Some options and methods which are marked as _deprecated_ in v2 are now _obsolete_. 
+
+Due to major change in HTML structure, CSS adjustments made in v1 is not compatible with v3.
+
 ## Changed Options
 
 ### validate
