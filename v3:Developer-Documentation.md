@@ -103,9 +103,13 @@ Clear active control reference. Also do cleanups after widget.onMouseDown.popup.
 
 onBlur event handler for popup layout.
 
+**WCP.Handler.input_keyup**
+
+Update the color picker while user type in color value.
+
 **WCP.Handler.input_change**
 
-Update the color picker when input is changed.
+Reformat the input value based on selected color and configurations.
 
 **WCP.Handler.input_focus_popup**
 
