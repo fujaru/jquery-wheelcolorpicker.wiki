@@ -27,6 +27,7 @@ Contents
   6. [[Event Handlers|v3:Developer-Documentation#event-handlers]]
 8. [[Developer Tools]]
 9. [[Migration from v2|v3:Migration from v2]]
+10. [[Migration from v1|v3:Migration from v1]]
 
 ### Version 2
 * [[Features|v2:Features]]
