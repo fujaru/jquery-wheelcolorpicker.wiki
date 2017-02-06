@@ -9,6 +9,9 @@ Previously, `dir` option was used to determine the location of image files. The 
 ### inverseLabel
 Inverse text color has known readability issue when Value near 0.5 is chosen. It has been replaced with black/white color which has better readability.
 
+### validate
+This option has been renamed to `autoConvert`.
+
 
 ## Deprecated Options
 
@@ -52,8 +55,6 @@ This option is planned to be removed. You should directly set the input element 
 **If `userinput` is false**
     $(input).removeAttr('readonly');
 
-### validate
-This option has been renamed to `autoConvert`.
 
 ## Obsolete Methods
 
