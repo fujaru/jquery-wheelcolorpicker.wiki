@@ -18,7 +18,7 @@ autoFormat: false
 ## Deprecated Options
 
 ### preserveWheel
-The option has been renamed to `live`. Please note that the value is inversed.
+The option has been renamed to `live`. Please note that the value is **inversed**.
 
 When `preserveWheel` in v1 is set to `true`, set `live` to `false`.
 
