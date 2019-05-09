@@ -10,6 +10,13 @@ $(elm).on('change', function);
 ```
 The change event is sent to an element when its value changes, either by typing directly or by using the color picker. The event handler will be triggered once the element loses focus.
 
+### colorchange
+`since 3.0.6`<br />
+```
+$(elm).on('colorchange', function);
+```
+The 'colorchange' event is sent to the input element when its value changes. This event works whenever the input button is displayed (popup layout) or not (block layout)`
+
 ### focus
 `since 2.2` `buggy`<br />
 ```
