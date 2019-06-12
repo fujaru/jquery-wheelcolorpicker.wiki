@@ -1,12 +1,12 @@
 Contents
 =========
-[Project Homepage](http://www.jar2.net/projects/jquery-wheelcolorpicker)<br />
+[Project Homepage](https://raffer.one/projects/jquery-wheelcolorpicker)<br />
 [npm Repository](http://www.npmjs.com/package/jquery-wheelcolorpicker)
 
 ### Documentation
 1. [[Features|v3:Features]]
 2. [[What's New|v3:What's-New]]
-3. [Live Demo](http://files.jar2.net/jquery/wheelcolorpicker/example-v2/example.html)
+3. [Live Demo](https://files.raffer.one/jquery/wheelcolorpicker/example-v3/example.html)
 4. [[Getting Started]]
    1. [[Installation|Getting-Started#installation]]
    2. [[Usage|Getting-Started#usage]]
