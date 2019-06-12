@@ -3,7 +3,7 @@ Contents
 [Project Homepage](https://raffer.one/projects/jquery-wheelcolorpicker)<br />
 [npm Repository](http://www.npmjs.com/package/jquery-wheelcolorpicker)
 
-### Documentation
+### Version 3
 1. [[Features|v3:Features]]
 2. [[What's New|v3:What's-New]]
 3. [Live Demo](https://files.raffer.one/jquery/wheelcolorpicker/example-v3/example.html)
